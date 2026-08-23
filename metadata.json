@@ -1,0 +1,6 @@
+{
+  "name": "AI Music Studio - Neural Composer & DAW",
+  "description": "Comprehensive AI music composition workstation with neural MIDI generation, multi-track piano roll editor, real-time synthesizers, dataset preprocessing, and cloud collaboration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
